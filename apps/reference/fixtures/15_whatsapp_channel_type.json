@@ -1,0 +1,7 @@
+[
+  {
+    "model": "reference.notificationchanneltype",
+    "pk": 5,
+    "fields": { "code": "WHATSAPP", "label": "WhatsApp" }
+  }
+]

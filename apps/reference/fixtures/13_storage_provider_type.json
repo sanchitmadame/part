@@ -1,0 +1,22 @@
+[
+  {
+    "model": "reference.storageprovidertype",
+    "pk": 1,
+    "fields": { "code": "S3", "label": "S3" }
+  },
+  {
+    "model": "reference.storageprovidertype",
+    "pk": 2,
+    "fields": { "code": "GCS", "label": "GCS" }
+  },
+  {
+    "model": "reference.storageprovidertype",
+    "pk": 3,
+    "fields": { "code": "AZURE_BLOB", "label": "Azure Blob" }
+  },
+  {
+    "model": "reference.storageprovidertype",
+    "pk": 4,
+    "fields": { "code": "INTERNAL_SECURE", "label": "Internal Secure" }
+  }
+]

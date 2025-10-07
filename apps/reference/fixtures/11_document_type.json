@@ -1,0 +1,130 @@
+[
+  {
+    "model": "reference.documenttype",
+    "pk": 1,
+    "fields": {
+      "code": "ID_PROOF_FRONT",
+      "label": "ID Proof Front"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 2,
+    "fields": {
+      "code": "ID_PROOF_BACK",
+      "label": "ID Proof Back"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 3,
+    "fields": {
+      "code": "PASSPORT",
+      "label": "Passport"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 4,
+    "fields": {
+      "code": "DRIVING_LICENSE",
+      "label": "Driving License"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 5,
+    "fields": {
+      "code": "SELFIE_WITH_ID",
+      "label": "Selfie with ID"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 6,
+    "fields": {
+      "code": "ADDRESS_PROOF",
+      "label": "Address Proof"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 7,
+    "fields": {
+      "code": "UTILITY_BILL",
+      "label": "Utility Bill"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 8,
+    "fields": {
+      "code": "BANK_STATEMENT",
+      "label": "Bank Statement"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 9,
+    "fields": {
+      "code": "BUSINESS_REGISTRATION",
+      "label": "Business Registration"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 10,
+    "fields": {
+      "code": "TAX_IDENTIFICATION",
+      "label": "Tax Identification"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 11,
+    "fields": {
+      "code": "ARTICLES_OF_INCORPORATION",
+      "label": "Articles of Incorporation"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 12,
+    "fields": {
+      "code": "PROOF_OF_ADDRESS_BUSINESS",
+      "label": "Proof of Address Business"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 13,
+    "fields": {
+      "code": "DIRECTOR_ID",
+      "label": "Director ID"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 14,
+    "fields": {
+      "code": "UBO_DECLARATION",
+      "label": "UBO Declaration"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 15,
+    "fields": {
+      "code": "SIGNED_CONTRACT",
+      "label": "Signed Contract"
+    }
+  },
+  {
+    "model": "reference.documenttype",
+    "pk": 16,
+    "fields": {
+      "code": "USER_UPLOADED_OTHER",
+      "label": "User Uploaded Other"
+    }
+  }
+]

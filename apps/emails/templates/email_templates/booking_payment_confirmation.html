@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            font-size: 15px;
+            background-color: #FFF;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #F1EEE9;
+            padding-top: 20px;
+        }
+        .header {
+            background-color: #F1EEE9;
+            text-align: right;
+            padding: 10px 20px;
+        }
+        .footer {
+            background-color: #F1EEE9;
+            text-align: center;
+            padding: 10px 0;
+        }
+        .content {
+            background-color: #2094be;
+            padding: 20px;
+            color: #000;
+            position: relative; /* Allows layering */
+        }
+
+        .content::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-repeat: no-repeat;
+            background-size: contain; /* Adjust as needed */
+            background-position: center;
+            filter: blur(2px); /* Adjust the blur level */
+            opacity: 0.6; /* Makes it subtle */
+            z-index: 0;
+        }
+
+        .content * {
+            position: relative; /* Ensures text is above the blurred background */
+            z-index: 1;
+        }
+        .content h1 {
+            font-size: 21px;
+            font-weight: bold;
+        }
+        .content p {
+            margin: 10px 0;
+        }
+        .content .bold {
+            font-weight: bold;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+        .social-icons img {
+            width: 30px;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://devapi.partment.co/media/images/partment-stay-logo1.png" style="width: 300px" alt="Partment Stays Logo">
+        </div>
+
+        <!-- START: Content Section with Background Image -->
+        <div class="content" style="padding: 0; margin: 0;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0"
+                   background="https://devapi.partment.co/media/images/partment-stay-background-image.jpg"
+                   style="background-repeat: no-repeat; background-size: cover; background-position: center; background-color: #2094be; opacity: 0.6">
+                <tr>
+                    <td style="padding: 20px; color: #000; background-color: rgba(255,255,255,0.85);">
+                        <h1 style="font-size: 21px; font-weight: bold;">Booking Confirmation</h1>
+                        <p style="margin-top: 30px;">Your Booking is Confirmed!</p>
+                        <p style="margin-top: 30px;">Dear {{data.username}},</p>
+                        <p>Thank you for choosing Partment Stay. Your booking for <strong>{{data.property}}</strong> has been confirmed.</p>
+
+                        <h1 style="margin-top: 30px;">Check-in Details</h1>
+                        <p>Booking ID: <strong>{{data.booking_id}}</strong></p>
+                        <p>Check-in: <strong>{{data.check_in}}</strong></p>
+                        <p>Check-out: <strong>{{data.check_out}}</strong></p>
+                        <p>Amount: <strong>{{data.currency}} {{data.amount}}</strong></p>
+
+                        <p style="margin-top: 30px;">A few hours before check-in, further details will be provided.</p>
+                        <p style="margin-top: 30px; font-weight: bold;">Please note that the door lock code is valid from your check-in date at 3:00 p.m. until your check-out date at 11:00 a.m.</p>
+                        <p style="margin-top: 30px;">You can view your booking anytime in your account dashboard. Need help? Reply to this email or contact us at <strong>+201017908546</strong>.</p>
+                        <p style="margin-top: 30px;">We hope you have a wonderful stay!</p>
+                        <p style="margin-top: 30px;">Regards,<br>Partment Community Team</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <!-- END: Content Section -->
+
+        <div class="footer">
+            <div class="social-icons">
+                <a href="https://www.facebook.com/partment.co/" target="_blank"><img src="https://devapi.partment.co/media/images/fasebook.png" alt="Facebook"></a>
+                <a href="https://www.linkedin.com/company/partment-co/" target="_blank"><img src="https://devapi.partment.co/media/images/link.png" alt="LinkedIn"></a>
+                <a href="https://www.instagram.com/partment.co/" target="_blank"><img src="https://devapi.partment.co/media/images/insta1.png" alt="Instagram"></a>
+            </div>
+            <p>Contact us directly at <strong>+201030110692</strong></p>
+            <p><a href="#">Unsubscribe</a> | <a href="#">Manage preferences</a></p>
+        </div>
+    </div>
+</body>
+</html>

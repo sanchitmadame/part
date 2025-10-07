@@ -1,0 +1,50 @@
+[
+  {
+    "model": "reference.documentstatus",
+    "pk": 1,
+    "fields": {
+      "code": "UPLOADED",
+      "label": "Uploaded"
+    }
+  },
+  {
+    "model": "reference.documentstatus",
+    "pk": 2,
+    "fields": {
+      "code": "PENDING_VERIFICATION",
+      "label": "Pending Verification"
+    }
+  },
+  {
+    "model": "reference.documentstatus",
+    "pk": 3,
+    "fields": {
+      "code": "VERIFIED",
+      "label": "Verified"
+    }
+  },
+  {
+    "model": "reference.documentstatus",
+    "pk": 4,
+    "fields": {
+      "code": "REJECTED",
+      "label": "Rejected"
+    }
+  },
+  {
+    "model": "reference.documentstatus",
+    "pk": 5,
+    "fields": {
+      "code": "ARCHIVED",
+      "label": "Archived"
+    }
+  },
+  {
+    "model": "reference.documentstatus",
+    "pk": 6,
+    "fields": {
+      "code": "EXPIRED",
+      "label": "Expired"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "model": "reference.paymentmethodpurpose",
+    "pk": 1,
+    "fields": { "code": "PAYIN", "label": "Pay In" }
+  },
+  {
+    "model": "reference.paymentmethodpurpose",
+    "pk": 2,
+    "fields": { "code": "PAYOUT", "label": "Pay Out" }
+  },
+  {
+    "model": "reference.paymentmethodpurpose",
+    "pk": 3,
+    "fields": { "code": "BOTH", "label": "Both" }
+  }
+]

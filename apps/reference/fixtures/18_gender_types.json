@@ -1,0 +1,5 @@
+[
+  {"model": "reference.gendertype", "pk": "MALE", "fields": {"label": "Male"}},
+  {"model": "reference.gendertype", "pk": "FEMALE", "fields": {"label": "Female"}},
+  {"model": "reference.gendertype", "pk": "OTHER", "fields": {"label": "Other"}}
+] 

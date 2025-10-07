@@ -1,0 +1,72 @@
+[
+  {
+    "model": "reference.emailtype",
+    "pk": 1,
+    "fields": {
+      "email_type": "SIGNUP"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 2,
+    "fields": {
+      "email_type": "EMAIL_VERIFICATION"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 3,
+    "fields": {
+      "email_type": "PHONE_VERIFICATION"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 4,
+    "fields": {
+      "email_type": "PASSWORD_RESET"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 5,
+    "fields": {
+      "email_type": "SOCIAL_ACCOUNT_LINKING"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 6,
+    "fields": {
+      "email_type": "RECOVERY_EMAIL_VERIFICATION"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 7,
+    "fields": {
+      "email_type": "RECOVERY_PHONE_VERIFICATION"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 8,
+    "fields": {
+      "email_type": "TWO_FACTOR_AUTHENTICATION_SETUP"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 9,
+    "fields": {
+      "email_type": "TWO_FACTOR_AUTHENTICATION_CODE"
+    }
+  },
+  {
+    "model": "reference.emailtype",
+    "pk": 10,
+    "fields": {
+      "email_type": "RELATIONSHIP_INVITE"
+    }
+  }
+]

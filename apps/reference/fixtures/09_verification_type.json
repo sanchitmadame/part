@@ -1,0 +1,12 @@
+[
+  {
+    "model": "reference.verificationtype",
+    "pk": 1,
+    "fields": { "code": "INDIVIDUAL_KYC", "label": "Individual KYC" }
+  },
+  {
+    "model": "reference.verificationtype",
+    "pk": 2,
+    "fields": { "code": "BUSINESS_KYB", "label": "Business KYB" }
+  }
+]

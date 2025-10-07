@@ -1,0 +1,112 @@
+
+services:
+  db:
+    image: postgres:14
+    restart: always
+    environment:
+      POSTGRES_DB: ${DJANGO_DB_NAME}
+      POSTGRES_USER: ${DJANGO_DB_USER}
+      POSTGRES_PASSWORD: ${DJANGO_DB_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5433:5432"
+    env_file:
+      - .docker.env
+
+  redis:
+    image: redis:7
+    ports:
+      - "6380:6379"
+
+  migrate:
+    build: .
+    command: >
+      sh -c "python manage.py migrate --noinput &&
+             python manage.py load_fixtures --dir=apps/reference/fixtures/ &&
+             python manage.py load_fixtures --dir=apps/common/fixtures/ &&
+             python manage.py loaddata apps/notifications/fixtures/01_basic_notification_templates.json"
+    entrypoint: /api_development/entrypoint.sh
+    volumes:
+      - .:/api_development
+    env_file:
+      - .docker.env
+    depends_on:
+      - db
+      - redis
+
+  web:
+    build: .
+    command: python manage.py runserver 0.0.0.0:8000
+    entrypoint: /api_development/entrypoint.sh
+    volumes:
+      - .:/api_development
+      - static_volume:/api_development/static
+      - media_volume:/api_development/media
+    env_file:
+      - .docker.env
+    environment:
+      - DJANGO_SETTINGS_MODULE=partment.settings.local_host
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      db:
+        condition: service_started
+      redis:
+        condition: service_started
+    ports:
+      - "8000:8000"
+
+  celery:
+    build: .
+    command: celery -A partment worker -l info
+    entrypoint: /api_development/entrypoint.sh
+    volumes:
+      - .:/api_development
+    env_file:
+      - .docker.env
+    environment:
+      - DJANGO_SETTINGS_MODULE=partment.settings.local_host
+      - CELERY_BROKER_URL=redis://redis:6379/0
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      db:
+        condition: service_started
+      redis:
+        condition: service_started
+
+  celery-beat:
+    build: .
+    command: celery -A partment beat -l info
+    entrypoint: /api_development/entrypoint.sh
+    volumes:
+      - .:/api_development
+    env_file:
+      - .docker.env
+    environment:
+      - DJANGO_SETTINGS_MODULE=partment.settings.local_host
+      - CELERY_BROKER_URL=redis://redis:6379/0
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      db:
+        condition: service_started
+      redis:
+        condition: service_started
+
+  nginx:
+    image: nginx:1.25-alpine
+    depends_on:
+      - web
+    volumes:
+      - static_volume:/api_development/static
+      - media_volume:/api_development/media
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - "80:80"
+
+volumes:
+  postgres_data:
+  static_volume:
+  media_volume: 

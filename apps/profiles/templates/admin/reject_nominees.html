@@ -1,0 +1,23 @@
+{% extends "admin/base_site.html" %}
+{% load i18n l10n admin_urls %}
+
+{% block content %}
+<div>
+    <p>You have selected {{ nominees|length }} nominee{{ nominees|length|pluralize }} to reject:</p>
+    <ul>
+    {% for nominee in nominees %}
+        <li>{{ nominee }}</li>
+    {% endfor %}
+    </ul>
+    <p>Please provide a reason for rejecting these nominees:</p>
+    <form action="" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <div>
+            <input type="hidden" name="action" value="reject_nominees_with_reason" />
+            <input type="submit" name="apply" value="Reject Nominees" />
+            <a href="{% url opts|admin_urlname:'changelist' %}" class="button cancel-link">Cancel</a>
+        </div>
+    </form>
+</div>
+{% endblock %} 

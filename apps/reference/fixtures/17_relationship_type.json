@@ -1,0 +1,51 @@
+[
+  {
+    "model": "reference.relationshiptype",
+    "pk": "SPOUSE",
+    "fields": {
+      "label": "Spouse"
+    }
+  },
+  {
+    "model": "reference.relationshiptype",
+    "pk": "PARENT",
+    "fields": {
+      "label": "Parent"
+    }
+  },
+  {
+    "model": "reference.relationshiptype",
+    "pk": "CHILD",
+    "fields": {
+      "label": "Child"
+    }
+  },
+  {
+    "model": "reference.relationshiptype",
+    "pk": "SIBLING",
+    "fields": {
+      "label": "Sibling"
+    }
+  },
+  {
+    "model": "reference.relationshiptype",
+    "pk": "COUSIN",
+    "fields": {
+      "label": "Cousin"
+    }
+  },
+  {
+    "model": "reference.relationshiptype",
+    "pk": "FRIEND",
+    "fields": {
+      "label": "Friend"
+    }
+  },
+  {
+    "model": "reference.relationshiptype",
+    "pk": "OTHER",
+    "fields": {
+      "label": "Other"
+    }
+  }
+] 

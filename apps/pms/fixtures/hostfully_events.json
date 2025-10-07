@@ -1,0 +1,130 @@
+[
+  {
+    "model": "pms.webhookevent",
+    "pk": 1,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "NEW_INQUIRY"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 2,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "NEW_BOOKING_REQUEST"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 3,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "NEW_BOOKING"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 4,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "NEW_BLOCKED_DATES"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 5,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "UNIT_CHANGED"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 6,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "BOOKING_UPDATED"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 7,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "BOOKING_CANCELLED"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 8,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "NEW_HOLD"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 9,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "NEW_PROPERTY"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 10,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "UPDATED_PROPERTY"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 11,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "DELETED_PROPERTY"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 12,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "ACTIVATED_PROPERTY"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 13,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "DEACTIVATED_PROPERTY"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 14,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "PINCODE_CREATED"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 15,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "PINCODE_DELETED"
+    }
+  },
+  {
+    "model": "pms.webhookevent",
+    "pk": 16,
+    "fields": {
+      "pms_service": "Hostfully",
+      "event_name": "NEW_INBOX_MESSAGE"
+    }
+  }
+]

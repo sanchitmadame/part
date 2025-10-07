@@ -1,0 +1,26 @@
+[
+  {
+    "model": "reference.nomineestatus",
+    "pk": "PENDING",
+    "fields": {
+      "label": "Pending",
+      "description": "Awaiting admin approval"
+    }
+  },
+  {
+    "model": "reference.nomineestatus",
+    "pk": "APPROVED",
+    "fields": {
+      "label": "Approved",
+      "description": "Nominee has been verified and approved"
+    }
+  },
+  {
+    "model": "reference.nomineestatus",
+    "pk": "REJECTED",
+    "fields": {
+      "label": "Rejected",
+      "description": "Admin has rejected the nominee request"
+    }
+  }
+] 

@@ -1,0 +1,12 @@
+[
+  {
+    "model": "reference.verificationmethodtype",
+    "pk": "SMS",
+    "fields": { "code": "SMS", "label": "SMS" }
+  },
+  {
+    "model": "reference.verificationmethodtype",
+    "pk": "WHATSAPP",
+    "fields": { "code": "WHATSAPP", "label": "WhatsApp" }
+  }
+] 

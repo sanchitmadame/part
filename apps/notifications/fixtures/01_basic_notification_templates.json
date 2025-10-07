@@ -1,0 +1,184 @@
+[
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440001",
+    "fields": {
+      "name": "email_verification",
+      "template_type": "EMAIL",
+      "channel": "EMAIL",
+      "subject": "Partment - Welcome",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Welcome onboard!\n\nBuying real estate is difficult, especially if it is outside of your Hometown! You need the local expertise to help you make your choice, based on the capital you want to invest and the nature of the location.\n\nPartment is built to make it easier for you to own the second home of your dreams… through co-ownership.\n\nWe're delighted to have you with us.\n\nTo add our catalog of dream homes to your life and use all the features of our platform, please validate your email address by clicking on the link below:\n\n{url}\n\nDon't hesitate to contact us if you have any inquiries or concerns on +201017908546\n\nSincerely,\nPartment Team",
+      "body_html": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><title>Welcome</title></head><body style=\"font-family: 'Tahoma', sans-serif; box-sizing: border-box; margin: 0; font-size: 30px;\"><table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:600px; margin: 0 auto; background-color: #f3f0ec; padding: 20px;\"><tr><td><img src=\"https://devapi.partment.co/media/images/Logo-inverted.png\" style=\"max-width:246.89px; width: clamp(114px,246.89px,24vw); margin-right:30px;\"></td><td style=\"text-align: end;\"><a href=\"\"><img src=\"https://devapi.partment.co/media/images/topimges.png\" style=\"max-width:246.89px; width: clamp(114px,246.89px,24vw); margin-bottom: 10px;\"></a></td></tr><tr><td colspan=\"2\"><h2 style=\"color: #081433; font-weight: 700; font-size:40px ; font-size:clamp(20px, 5vw, 40px); margin-top: 10px;\">Welcome to your next dream home</h2></td></tr><tr><td colspan=\"2\"><p style=\"font-size:20px; font-size: clamp(14px, 4vw, 20px); color: #081433; margin-bottom: 0px; margin-top: 1.5%;\"><b>Welcome onboard!</b></p><p style=\"font-size:20px; font-size: clamp(14px, 4vw, 20px); color: #081433; margin-bottom: 0px; margin-top: 1.5%;\">Buying real estate is difficult, especially if it is outside of your Hometown! You need the local expertise to help you make your choice, based on the capital you want to invest and the nature of the location.</p><p style=\"font-size:20px; font-size: clamp(14px, 4vw, 20px); color: #081433; margin-bottom: 0px; margin-top: 1.5%;\">Partment is built to make it easier for you to own the second home of your dreams… through co-ownership.</p><p style=\"font-size:20px; font-size: clamp(14px, 4vw, 20px); color: #081433; margin-bottom: 0px; margin-top: 1.5%;\">We're delighted to have you with us.</p><p style=\"font-size:20px; font-size: clamp(14px, 4vw, 20px); color: #081433; margin-bottom: 0px; margin-top: 1.5%;\">To add our catalog of dream homes to your life and use all the features of our platform, please validate your email address by clicking on the button below.</p><p style=\"font-size:20px; font-size: clamp(14px, 4vw, 20px); color: #081433; margin-bottom: 0px; margin-top: 1.5%;\">Don't hesitate to contact us if you have any inquiries or concerns on +201017908546</p><p style=\"font-size:20px; font-size: clamp(14px, 4vw, 20px); color: #081433; margin-bottom: 4%; margin-top: 4%;\"><b>Sincerely,</b><br>Partment Team</p><a href=\"{url}\"><button style=\"background-color: #3d5bf1;color: #fff;border: 0px solid #3d5bf1;font-family: 'Inter', sans-serif;font-size:20px; margin: 10px 0px;font-weight: 500; padding: 10px;\">Confirm Email</button></a></td></tr><tr><td colspan=\"2\"><div style=\"display: flex;justify-content: space-between; gap: 20px;margin-top: 40px;\"><div><img src=\"https://devapi.partment.co/media/images/group2.png\" alt=\"\" style=\"max-width: 100%;width: 100%; margin-bottom: 20px;\"></div></div></td></tr><tr style=\"background-color: #081433; color: #ffffff; margin-top: 20px; font-size: 18px; text-align: center;\"><td colspan=\"2\" style=\"margin-top: 5%;\"><a href=\"https://www.facebook.com/partment.co/\" target=\"_blank\" style=\"margin: 10px; border-radius: 50%; background: #081433;\"><img src=\"https://devapi.partment.co/media/images/fasebook.png\" style=\"max-width:50px; max-width: clamp(20px, 11vw, 50px); border-radius: 50%; margin-top: 60px;\" alt=\"\"></a><a href=\"https://www.linkedin.com/company/partment-co/\" target=\"_blank \" style=\"margin: 10px; border-radius: 50%; background: #081433;\"><img src=\"https://devapi.partment.co/media/images/link.png\" style=\"max-width:50px; max-width: clamp(20px, 11vw, 50px); border-radius: 50%;\" alt=\"\"></a><a href=\"https://www.instagram.com/partment.co/?igshid=MTA0ZTI1NzA%3D\" target=\"_blank\" style=\"margin: 10px; border-radius: 50%; background: #081433;\"><img src=\"https://devapi.partment.co/media/images/insta1.png\" style=\"max-width:50px; max-width: clamp(20px, 11vw, 50px); border-radius: 50%;\" alt=\"\"></a><p style=\"font-size:20px; font-size: clamp(16px, 4vw, 20px); color: #ffffff; margin-bottom: 0px; margin-top: 60px;\">Partment Tech B.V., Willem Frederick Hermansstraat 17, Amsterdam, Noord Holland, Netherlands</p></td></tr></table></body></html>",
+      "version": 1,
+      "is_active": true,
+      "description": "Welcome email template for new user registrations with email verification",
+      "variables": {
+        "url": "Complete verification URL",
+        "code": "Encrypted verification code",
+        "email": "User's email address",
+        "password": "User password (optional)",
+        "redirect_path": "Redirect path after verification"
+      }
+    }
+  },
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440002",
+    "fields": {
+      "name": "password_reset",
+      "template_type": "EMAIL",
+      "channel": "EMAIL",
+      "subject": "Reset Your Password",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Hi {user_name},\n\nWe received a request to reset your password. Click the link below to reset it:\n{reset_url}\n\nOr enter this reset code: {reset_token}\n\nThis link expires in 30 minutes.\n\nIf you didn't request this, please ignore this email.\n\nBest regards,\nPartment Team",
+      "body_html": "<html><body><h2>Reset Your Password</h2><p>Hi {user_name},</p><p>We received a request to reset your password. Click the link below to reset it:</p><p><a href=\"{reset_url}\" style=\"background-color: #dc3545; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;\">Reset Password</a></p><p>Or enter this reset code: <strong>{reset_token}</strong></p><p>This link expires in 30 minutes.</p><p>If you didn't request this, please ignore this email.</p><p>Best regards,<br>Partment Team</p></body></html>",
+      "version": 1,
+      "is_active": true,
+      "description": "Password reset template for user account recovery",
+      "variables": {
+        "user_name": "User's display name",
+        "reset_url": "Complete password reset URL",
+        "reset_token": "Password reset token",
+        "user_email": "User's email address"
+      }
+    }
+  },
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440003",
+    "fields": {
+      "name": "welcome_email",
+      "template_type": "EMAIL",
+      "channel": "EMAIL",
+      "subject": "Welcome to Partment!",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Hi {user_name},\n\nWelcome to Partment! We're excited to have you on board.\n\nYour account has been successfully created and verified. You can now:\n- Browse properties\n- Make bookings\n- Manage your profile\n\nIf you have any questions, feel free to contact our support team.\n\nBest regards,\nPartment Team",
+      "body_html": "<html><body><h2>Welcome to Partment!</h2><p>Hi {user_name},</p><p>Welcome to Partment! We're excited to have you on board.</p><p>Your account has been successfully created and verified. You can now:</p><ul><li>Browse properties</li><li>Make bookings</li><li>Manage your profile</li></ul><p>If you have any questions, feel free to contact our support team.</p><p>Best regards,<br>Partment Team</p></body></html>",
+      "version": 1,
+      "is_active": true,
+      "description": "Welcome email template for new users after successful registration",
+      "variables": {
+        "user_name": "User's display name",
+        "user_email": "User's email address"
+      }
+    }
+  },
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440004",
+    "fields": {
+      "name": "sms_verification",
+      "template_type": "SMS",
+      "channel": "SMS",
+      "subject": "Verification Code",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Your Partment verification code is: {verification_code}. Valid for 10 minutes. Do not share this code.",
+      "body_html": "",
+      "version": 1,
+      "is_active": true,
+      "description": "SMS verification code template for phone number verification",
+      "variables": {
+        "verification_code": "6-digit verification code",
+        "user_name": "User's display name"
+      }
+    }
+  },
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440005",
+    "fields": {
+      "name": "sms_2fa",
+      "template_type": "SMS",
+      "channel": "SMS",
+      "subject": "2FA Code",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Your Partment 2FA code is: {verification_code}. Valid for 5 minutes. Do not share this code.",
+      "body_html": "",
+      "version": 1,
+      "is_active": true,
+      "description": "SMS template for two-factor authentication codes",
+      "variables": {
+        "verification_code": "6-digit 2FA code",
+        "user_name": "User's display name"
+      }
+    }
+  },
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440006",
+    "fields": {
+      "name": "whatsapp_verification",
+      "template_type": "WHATSAPP",
+      "channel": "WHATSAPP",
+      "subject": "Verification Code",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Hi {user_name}! Your Partment verification code is: *{verification_code}*. Valid for 10 minutes. Please do not share this code with anyone.",
+      "body_html": "",
+      "version": 1,
+      "is_active": true,
+      "description": "WhatsApp verification code template for phone number verification",
+      "variables": {
+        "verification_code": "6-digit verification code",
+        "user_name": "User's display name"
+      }
+    }
+  },
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440007",
+    "fields": {
+      "name": "booking_confirmation",
+      "template_type": "EMAIL",
+      "channel": "EMAIL",
+      "subject": "Booking Confirmation - {property_name}",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Hi {user_name},\n\nYour booking has been confirmed!\n\nBooking Details:\n- Property: {property_name}\n- Check-in: {checkin_date}\n- Check-out: {checkout_date}\n- Guests: {guest_count}\n- Total Amount: {total_amount}\n- Booking ID: {booking_id}\n\nWe look forward to hosting you!\n\nBest regards,\nPartment Team",
+      "body_html": "<html><body><h2>Booking Confirmation</h2><p>Hi {user_name},</p><p>Your booking has been confirmed!</p><h3>Booking Details:</h3><ul><li><strong>Property:</strong> {property_name}</li><li><strong>Check-in:</strong> {checkin_date}</li><li><strong>Check-out:</strong> {checkout_date}</li><li><strong>Guests:</strong> {guest_count}</li><li><strong>Total Amount:</strong> {total_amount}</li><li><strong>Booking ID:</strong> {booking_id}</li></ul><p>We look forward to hosting you!</p><p>Best regards,<br>Partment Team</p></body></html>",
+      "version": 1,
+      "is_active": true,
+      "description": "Email template for booking confirmation notifications",
+      "variables": {
+        "user_name": "User's display name",
+        "property_name": "Name of the booked property",
+        "checkin_date": "Check-in date",
+        "checkout_date": "Check-out date",
+        "guest_count": "Number of guests",
+        "total_amount": "Total booking amount",
+        "booking_id": "Unique booking identifier"
+      }
+    }
+  },
+  {
+    "model": "notifications.notificationtemplate",
+    "pk": "550e8400-e29b-41d4-a716-446655440008",
+    "fields": {
+      "name": "payment_confirmation",
+      "template_type": "EMAIL",
+      "channel": "EMAIL",
+      "subject": "Payment Received - {transaction_id}",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z",
+      "body_text": "Hi {user_name},\n\nWe have received your payment successfully.\n\nPayment Details:\n- Amount: {amount}\n- Transaction ID: {transaction_id}\n- Payment Method: {payment_method}\n- Date: {payment_date}\n- For: {payment_description}\n\nThank you for your payment!\n\nBest regards,\nPartment Team",
+      "body_html": "<html><body><h2>Payment Confirmation</h2><p>Hi {user_name},</p><p>We have received your payment successfully.</p><h3>Payment Details:</h3><ul><li><strong>Amount:</strong> {amount}</li><li><strong>Transaction ID:</strong> {transaction_id}</li><li><strong>Payment Method:</strong> {payment_method}</li><li><strong>Date:</strong> {payment_date}</li><li><strong>For:</strong> {payment_description}</li></ul><p>Thank you for your payment!</p><p>Best regards,<br>Partment Team</p></body></html>",
+      "version": 1,
+      "is_active": true,
+      "description": "Email template for payment confirmation notifications",
+      "variables": {
+        "user_name": "User's display name",
+        "amount": "Payment amount",
+        "transaction_id": "Transaction identifier",
+        "payment_method": "Payment method used",
+        "payment_date": "Date of payment",
+        "payment_description": "Description of what the payment is for"
+      }
+    }
+  }
+]

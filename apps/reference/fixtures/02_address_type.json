@@ -1,0 +1,32 @@
+[
+  {
+    "model": "reference.addresstype",
+    "pk": 1,
+    "fields": { "code": "PRIMARY", "label": "Primary" }
+  },
+  {
+    "model": "reference.addresstype",
+    "pk": 2,
+    "fields": { "code": "BILLING", "label": "Billing" }
+  },
+  {
+    "model": "reference.addresstype",
+    "pk": 3,
+    "fields": { "code": "SHIPPING", "label": "Shipping" }
+  },
+  {
+    "model": "reference.addresstype",
+    "pk": 4,
+    "fields": { "code": "PROPERTY", "label": "Property" }
+  },
+  {
+    "model": "reference.addresstype",
+    "pk": 5,
+    "fields": { "code": "BUSINESS_REGISTERED", "label": "Business Registered" }
+  },
+  {
+    "model": "reference.addresstype",
+    "pk": 6,
+    "fields": { "code": "BUSINESS_OPERATING", "label": "Business Operating" }
+  }
+]

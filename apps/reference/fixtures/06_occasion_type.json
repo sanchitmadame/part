@@ -1,0 +1,17 @@
+[
+  {
+    "model": "reference.occasiontype",
+    "pk": 1,
+    "fields": { "code": "BIRTHDAY", "label": "Birthday" }
+  },
+  {
+    "model": "reference.occasiontype",
+    "pk": 2,
+    "fields": { "code": "ANNIVERSARY", "label": "Anniversary" }
+  },
+  {
+    "model": "reference.occasiontype",
+    "pk": 3,
+    "fields": { "code": "CUSTOM", "label": "Custom" }
+  }
+]

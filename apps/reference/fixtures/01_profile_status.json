@@ -1,0 +1,30 @@
+[
+  {
+    "model": "reference.profilestatus",
+    "pk": 1,
+    "fields": {
+      "status": "ACTIVE"
+    }
+  },
+  {
+    "model": "reference.profilestatus",
+    "pk": 2,
+    "fields": {
+      "status": "PENDING"
+    }
+  },
+  {
+    "model": "reference.profilestatus",
+    "pk": 3,
+    "fields": {
+      "status": "APPROVAL"
+    }
+  },
+  {
+    "model": "reference.profilestatus",
+    "pk": 4,
+    "fields": {
+      "status": "INACTIVE"
+    }
+  }
+]

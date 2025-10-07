@@ -1,0 +1,9 @@
+# requirements-dev.txt
+-r requirements.txt  # include all production dependencies
+
+# Developer-only packages
+django-debug-toolbar>=4.3.0
+django-extensions>=3.2.3
+ipython>=8.12.0
+pytest>=8.2.0
+pytest-django>=4.8.0

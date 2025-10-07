@@ -1,0 +1,22 @@
+[
+  {
+    "model": "reference.notificationchanneltype",
+    "pk": 1,
+    "fields": { "code": "EMAIL", "label": "Email" }
+  },
+  {
+    "model": "reference.notificationchanneltype",
+    "pk": 2,
+    "fields": { "code": "SMS", "label": "SMS" }
+  },
+  {
+    "model": "reference.notificationchanneltype",
+    "pk": 3,
+    "fields": { "code": "PUSH_NOTIFICATION", "label": "Push Notification" }
+  },
+  {
+    "model": "reference.notificationchanneltype",
+    "pk": 4,
+    "fields": { "code": "IN_APP_MESSAGE", "label": "In-App Message" }
+  }
+]

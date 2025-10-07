@@ -1,0 +1,23 @@
+[
+    {
+        "model": "reference.authtype",
+        "pk": 1,
+        "fields": {
+            "auth_type": "PASSWORD"
+        }
+    },
+    {
+        "model": "reference.authtype",
+        "pk": 2,
+        "fields": {
+            "auth_type": "GOOGLE"
+        }
+    },
+    {
+        "model": "reference.authtype",
+        "pk": 3,
+        "fields": {
+            "auth_type": "FACEBOOK"
+        }
+    }
+]

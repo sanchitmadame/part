@@ -1,0 +1,5 @@
+from apps.accounts.services.registration_service import RegistrationService
+
+# Re-export functions for backward compatibility
+send_signup_email_notification = RegistrationService.send_signup_email_notification
+create_and_send_email_code = RegistrationService.create_and_send_email_code

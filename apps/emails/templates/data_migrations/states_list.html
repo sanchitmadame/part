@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>State</title>
+    
+    <!-- CSS code -->
+    <style>
+        h1 {
+            color: green;
+        }
+    
+        h2,
+        h3 {
+            font-family: Impact;
+        }
+    
+        body {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h1>State List</h1>
+
+<!-- <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <label for="csv_file">Choose the CSV File to Upload:</label>
+    <input type="file" name="csv_file" accept=".csv" required><br><br>
+    <input type="submit" value="Upload">
+</form> -->
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <label for="csv_file">Choose the CSV File to Upload:</label>
+    <input type="file" name="csv_file" accept=".csv" required><br><br>
+    <input type="submit" value="Upload">
+</form>
+
+
+</body>
+</html>

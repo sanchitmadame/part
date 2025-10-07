@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Country</title>
+    
+    <!-- CSS code -->
+    <style>
+        h1 {
+            color: green;
+        }
+    
+        h2,
+        h3 {
+            font-family: Impact;
+        }
+    
+        body {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Country List</h1>
+
+<!-- Form for uploading CSV file -->
+<form action="" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <label for="myFile">Choose the File to upload:</label>
+    <input type="file" id="myFile" name="csv_file" accept=".csv" required><br><br>
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>

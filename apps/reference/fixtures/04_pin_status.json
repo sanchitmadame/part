@@ -1,0 +1,17 @@
+[
+  {
+    "model": "reference.pinstatus",
+    "pk": "ACTIVE",
+    "fields": { "code": "ACTIVE", "label": "Active" }
+  },
+  {
+    "model": "reference.pinstatus",
+    "pk": "LOCKED",
+    "fields": { "code": "LOCKED", "label": "Locked" }
+  },
+  {
+    "model": "reference.pinstatus",
+    "pk": "DISABLED",
+    "fields": { "code": "DISABLED", "label": "Disabled" }
+  }
+] 

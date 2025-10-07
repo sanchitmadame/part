@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  migrate:
+    entrypoint: /bin/sh -c
+    command: >
+      sh -c "sed 's/\r$//' /api_development/entrypoint.sh > /tmp/entrypoint_fixed.sh &&
+             chmod +x /tmp/entrypoint_fixed.sh &&
+             exec /tmp/entrypoint_fixed.sh python manage.py migrate --noinput &&
+             python manage.py load_fixtures --dir=apps/reference/fixtures/ &&
+             python manage.py load_fixtures --dir=apps/common/fixtures/ &&
+             python manage.py loaddata apps/notifications/fixtures/01_basic_notification_templates.json"
+    volumes:
+      - .:/api_development
+
+  web:
+    entrypoint: /bin/sh -c
+    command: >
+      sh -c "sed 's/\r$//' /api_development/entrypoint.sh > /tmp/entrypoint_fixed.sh &&
+             chmod +x /tmp/entrypoint_fixed.sh &&
+             exec /tmp/entrypoint_fixed.sh python manage.py runserver 0.0.0.0:8000"
+    volumes:
+      - .:/api_development
+
+  celery:
+    entrypoint: /bin/sh -c
+    command: >
+      sh -c "sed 's/\r$//' /api_development/entrypoint.sh > /tmp/entrypoint_fixed.sh &&
+             chmod +x /tmp/entrypoint_fixed.sh &&
+             exec /tmp/entrypoint_fixed.sh celery -A partment worker -l info"
+    volumes:
+      - .:/api_development
+
+  celery-beat:
+    entrypoint: /bin/sh -c
+    command: >
+      sh -c "sed 's/\r$//' /api_development/entrypoint.sh > /tmp/entrypoint_fixed.sh &&
+             chmod +x /tmp/entrypoint_fixed.sh &&
+             exec /tmp/entrypoint_fixed.sh celery -A partment beat -l info"
+    volumes:
+      - .:/api_development 

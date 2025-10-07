@@ -1,0 +1,109 @@
+[
+  {
+    "model": "reference.persona",
+    "pk": "214e0b08-3218-4199-af5f-ab7650900d37",
+    "fields": {
+      "display_name": "OWNER",
+      "description": "Users owning properties or shares",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.persona",
+    "pk": "53ab688f-32ae-49f5-9cc6-b6c10f688e59",
+    "fields": {
+      "display_name": "RENTER",
+      "description": "Users booking short-term rentals",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.persona",
+    "pk": "effa0625-0d8e-40ef-a20a-b7f242f22fc6",
+    "fields": {
+      "display_name": "SELLER",
+      "description": "Users selling properties or shares",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.accountrole",
+    "pk": "00ba805f-f873-49bc-a114-cd86a87ee39e",
+    "fields": {
+      "persona": "214e0b08-3218-4199-af5f-ab7650900d37",
+      "display_name": "LANDLORD",
+      "description": "Partners listing properties",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.accountrole",
+    "pk": "d4e16e24-f995-4c69-ba27-56a7913698e3",
+    "fields": {
+      "persona": "214e0b08-3218-4199-af5f-ab7650900d37",
+      "display_name": "FRACTIONAL_INVESTOR",
+      "description": "Holds property shares",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.accountrole",
+    "pk": "cdbb9b52-0517-4596-8c12-4177ad0da66a",
+    "fields": {
+      "persona": "214e0b08-3218-4199-af5f-ab7650900d37",
+      "display_name": "CO_OWNER",
+      "description": "Shared property owners",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.accountrole",
+    "pk": "dda625d8-fec4-42ea-9d3f-84a9b0b6e59d",
+    "fields": {
+      "persona": "53ab688f-32ae-49f5-9cc6-b6c10f688e59",
+      "display_name": "RENTER_CUSTOMER",
+      "description": "Guest user for rentals",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.accountrole",
+    "pk": "a9808dfa-659e-4a09-ba5d-13f481661ebd",
+    "fields": {
+      "persona": "effa0625-0d8e-40ef-a20a-b7f242f22fc6",
+      "display_name": "BROKER",
+      "description": "Licensed broker",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.accountrole",
+    "pk": "7ab13370-8c6b-49f1-bfaa-dd03ee1fd62b",
+    "fields": {
+      "persona": "effa0625-0d8e-40ef-a20a-b7f242f22fc6",
+      "display_name": "PROPERTY_DEVELOPER",
+      "description": "Lists new developments",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "reference.accountrole",
+    "pk": "16372dda-a9be-4074-9be7-adfdd5f52b67",
+    "fields": {
+      "persona": "effa0625-0d8e-40ef-a20a-b7f242f22fc6",
+      "display_name": "INDIVIDUAL_SELLER",
+      "description": "Sells personal property",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  }
+]

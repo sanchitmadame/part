@@ -1,0 +1,17 @@
+[
+  {
+    "model": "reference.paymentmethodtype",
+    "pk": 1,
+    "fields": { "code": "CARD", "label": "Card" }
+  },
+  {
+    "model": "reference.paymentmethodtype",
+    "pk": 2,
+    "fields": { "code": "BANK_ACCOUNT", "label": "Bank Account" }
+  },
+  {
+    "model": "reference.paymentmethodtype",
+    "pk": 3,
+    "fields": { "code": "DIGITAL_WALLET", "label": "Digital Wallet" }
+  }
+]

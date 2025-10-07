@@ -1,0 +1,22 @@
+[
+  {
+    "model": "reference.paymentcontexttype",
+    "pk": 1,
+    "fields": { "code": "GLOBAL", "label": "Global" }
+  },
+  {
+    "model": "reference.paymentcontexttype",
+    "pk": 2,
+    "fields": { "code": "PERSONA", "label": "Persona" }
+  },
+  {
+    "model": "reference.paymentcontexttype",
+    "pk": 3,
+    "fields": { "code": "PROFILE", "label": "Profile" }
+  },
+  {
+    "model": "reference.paymentcontexttype",
+    "pk": 4,
+    "fields": { "code": "BUSINESS_LINE", "label": "Business Line" }
+  }
+]

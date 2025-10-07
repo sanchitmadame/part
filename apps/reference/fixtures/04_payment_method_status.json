@@ -1,0 +1,25 @@
+[
+  {
+    "model": "reference.paymentmethodstatus",
+    "pk": 1,
+    "fields": { "code": "ACTIVE", "label": "Active" }
+  },
+  {
+    "model": "reference.paymentmethodstatus",
+    "pk": 2,
+    "fields": { "code": "EXPIRED", "label": "Expired" }
+  },
+  {
+    "model": "reference.paymentmethodstatus",
+    "pk": 3,
+    "fields": { "code": "INVALID", "label": "Invalid" }
+  },
+  {
+    "model": "reference.paymentmethodstatus",
+    "pk": 4,
+    "fields": {
+      "code": "PENDING_VERIFICATION",
+      "label": "Pending Verification"
+    }
+  }
+]

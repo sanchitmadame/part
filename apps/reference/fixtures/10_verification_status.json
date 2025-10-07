@@ -1,0 +1,37 @@
+[
+  {
+    "model": "reference.verificationstatus",
+    "pk": 1,
+    "fields": { "code": "NOT_STARTED", "label": "Not Started" }
+  },
+  {
+    "model": "reference.verificationstatus",
+    "pk": 2,
+    "fields": { "code": "PENDING_SUBMISSION", "label": "Pending Submission" }
+  },
+  {
+    "model": "reference.verificationstatus",
+    "pk": 3,
+    "fields": { "code": "PENDING_REVIEW", "label": "Pending Review" }
+  },
+  {
+    "model": "reference.verificationstatus",
+    "pk": 4,
+    "fields": { "code": "VERIFIED", "label": "Verified" }
+  },
+  {
+    "model": "reference.verificationstatus",
+    "pk": 5,
+    "fields": { "code": "REJECTED", "label": "Rejected" }
+  },
+  {
+    "model": "reference.verificationstatus",
+    "pk": 6,
+    "fields": { "code": "NEEDS_RESUBMISSION", "label": "Needs Resubmission" }
+  },
+  {
+    "model": "reference.verificationstatus",
+    "pk": 7,
+    "fields": { "code": "EXPIRED", "label": "Expired" }
+  }
+]
